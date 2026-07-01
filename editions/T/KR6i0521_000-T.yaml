@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0521/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛昇忉利天為母說法經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0815.xml
+    old_id: T17n0815
+hash: sha256:0e8fec037c7493f280d7012adab8158c7a78cf77b851abb301cc5412fe79ff1a

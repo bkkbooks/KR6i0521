@@ -1,0 +1,62 @@
+canonical_identifier: bkk:krp/KR6i0521/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0521/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛昇忉利天為母說法經
+  identifiers:
+    krp: KR6i0521
+    cbeta: T17n0815
+    cbeta_old_id: T17n0815
+    authorityid: CA0001078
+    json_key: T0815
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0815.xml
+    old_id: T17n0815
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0521_000-T.yaml, hash: 'sha256:0e8fec037c7493f280d7012adab8158c7a78cf77b851abb301cc5412fe79ff1a'}
+  - {seq: 1, filename: KR6i0521_001-T.yaml, hash: 'sha256:a27b61852de2e93f0dce280dec9055488721c5fb712a3d32047252270b81db33'}
+  - {seq: 2, filename: KR6i0521_002-T.yaml, hash: 'sha256:7121903c94e7818ca48f1134efd9e94e739299fa8de0ce0f1e529cbdd3f981a3'}
+  - {seq: 3, filename: KR6i0521_003-T.yaml, hash: 'sha256:c45ac76d4d244cd0fef17f63eaa05073470f1b6a429a0d11400d042193f451e8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0521_000-T.markers.yaml, hash: 'sha256:b811feeaf94e41f9054ea382d5b491e940fcba7caa5a6adc096cb173cb04dbdb'}
+  - {seq: 1, role: markers, filename: assets/KR6i0521_001-T.markers.yaml, hash: 'sha256:d48bed5be67b685732ed5a45d09dbeeff4229ea2d5e238f7b7b529484ae20bba'}
+  - {seq: 2, role: markers, filename: assets/KR6i0521_002-T.markers.yaml, hash: 'sha256:680a7bb0f74d40c6bae0f3da99a8340ae8706e9b9ef805973e463b622949186f'}
+  - {seq: 3, role: markers, filename: assets/KR6i0521_003-T.markers.yaml, hash: 'sha256:68390783e0f620dc3ccb94af3ef6950b7fc26a3c08d13fba3006aaeb13bf9df1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0521_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6365
+  label: 佛昇忉利天為母說法經卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0521_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 4257
+  label: 佛昇忉利天為母說法經卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0521_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6175
+  label: 佛昇忉利天為母說法經卷下
+  type: juan
+  level: 1
+hash: sha256:c60ec2d43dbab2972b6058f1e905f1b0d9a6734a1f53eb3f578d34671291e254
