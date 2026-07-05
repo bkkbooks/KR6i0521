@@ -37,13 +37,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0521_000.yaml, hash: 'sha256:0e8fec037c7493f280d7012adab8158c7a78cf77b851abb301cc5412fe79ff1a'}
-  - {seq: 1, filename: KR6i0521_001.yaml, hash: 'sha256:5aaec50e92654f2b1e77de26de732138ac04daf0c6a01680f96069028f4895d3'}
-  - {seq: 2, filename: KR6i0521_002.yaml, hash: 'sha256:13da29f0e34db87f156c81f65ba2bc766eff0f9a56b2d97d1e633cc6c794352f'}
-  - {seq: 3, filename: KR6i0521_003.yaml, hash: 'sha256:8d2d986052ada8e681cc205ceb44b3bb96c92887bb66515855d799a2d3740f47'}
+  - {seq: 1, filename: KR6i0521_001.yaml, hash: 'sha256:a27b61852de2e93f0dce280dec9055488721c5fb712a3d32047252270b81db33'}
+  - {seq: 2, filename: KR6i0521_002.yaml, hash: 'sha256:7121903c94e7818ca48f1134efd9e94e739299fa8de0ce0f1e529cbdd3f981a3'}
+  - {seq: 3, filename: KR6i0521_003.yaml, hash: 'sha256:c45ac76d4d244cd0fef17f63eaa05073470f1b6a429a0d11400d042193f451e8'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0521_001.markers.yaml, hash: 'sha256:e35b8783235428cd35d023e9850994fceca8eecf670b79bcb462d43835223921'}
-  - {seq: 2, role: markers, filename: assets/KR6i0521_002.markers.yaml, hash: 'sha256:302f187f242f86f0c4c6376918aa39c912914f4a2fcc10832826ff7dcb33f91b'}
-  - {seq: 3, role: markers, filename: assets/KR6i0521_003.markers.yaml, hash: 'sha256:03dfa4aa0b8e30af37d1960ce047da919f3ebcefea6525602c2978aadc788ef0'}
+  - {seq: 0, role: markers, filename: assets/KR6i0521_000.markers.yaml, hash: 'sha256:0ba133ce99af9ee0674aa1d81248afb75d507699993fe21beaff9780de878553'}
+  - {seq: 1, role: markers, filename: assets/KR6i0521_001.markers.yaml, hash: 'sha256:6726dff6479150c11c763efc19bfbe38bd6978aa36bb458c4d23b5cb9fb7c57d'}
+  - {seq: 2, role: markers, filename: assets/KR6i0521_002.markers.yaml, hash: 'sha256:eef01427bedc6de52785529c150fac47b737613803552894811179a0639e1c34'}
+  - {seq: 3, role: markers, filename: assets/KR6i0521_003.markers.yaml, hash: 'sha256:0f521ab969e4bc387003700848b47ab00f3c4ee9160686090268b8b702c4a0be'}
 table_of_contents:
 - ref:
     seq: 1
@@ -75,7 +76,4 @@ table_of_contents:
   label: 佛昇忉利天為母說法經卷下
   type: juan
   level: 1
-hash: sha256:e50dac4e90a037be366a0d11d753c0d2afdced486ab8ce99041926114f6d9ee0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:780d58d25b85eeebeffd76bd5b76a6b3de86f64cbae251fb6020f93c46451a5d
