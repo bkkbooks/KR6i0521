@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0521/v1
 canonical_location: https://kanripo.org/bkk/KR6i0521/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛昇忉利天為母說法經
   identifiers:
@@ -37,14 +37,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0521_000.yaml, hash: 'sha256:0e8fec037c7493f280d7012adab8158c7a78cf77b851abb301cc5412fe79ff1a'}
-  - {seq: 1, filename: KR6i0521_001.yaml, hash: 'sha256:a27b61852de2e93f0dce280dec9055488721c5fb712a3d32047252270b81db33'}
-  - {seq: 2, filename: KR6i0521_002.yaml, hash: 'sha256:7121903c94e7818ca48f1134efd9e94e739299fa8de0ce0f1e529cbdd3f981a3'}
-  - {seq: 3, filename: KR6i0521_003.yaml, hash: 'sha256:c45ac76d4d244cd0fef17f63eaa05073470f1b6a429a0d11400d042193f451e8'}
+  - {seq: 1, filename: KR6i0521_001.yaml, hash: 'sha256:e457e506cd889a82a4d1a77d3c7836b706036cb51c83a2c7be4ffbdeb8ef16d1'}
+  - {seq: 2, filename: KR6i0521_002.yaml, hash: 'sha256:b93755c07a01760826bd91a4e5cdf82e876adbcb77197b94ce814b1840749b62'}
+  - {seq: 3, filename: KR6i0521_003.yaml, hash: 'sha256:02bc746653e9e19a02f63a695e9fb2b183921b46cd99c424b31ebf736bb0041c'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0521_000.markers.yaml, hash: 'sha256:0ba133ce99af9ee0674aa1d81248afb75d507699993fe21beaff9780de878553'}
-  - {seq: 1, role: markers, filename: assets/KR6i0521_001.markers.yaml, hash: 'sha256:6726dff6479150c11c763efc19bfbe38bd6978aa36bb458c4d23b5cb9fb7c57d'}
-  - {seq: 2, role: markers, filename: assets/KR6i0521_002.markers.yaml, hash: 'sha256:eef01427bedc6de52785529c150fac47b737613803552894811179a0639e1c34'}
-  - {seq: 3, role: markers, filename: assets/KR6i0521_003.markers.yaml, hash: 'sha256:0f521ab969e4bc387003700848b47ab00f3c4ee9160686090268b8b702c4a0be'}
+  - {seq: 1, role: markers, filename: assets/KR6i0521_001.markers.yaml, hash: 'sha256:7d9b463e994a0e34914b82478167a319a27d1d812906bba250a98b9569f1def9'}
+  - {seq: 2, role: markers, filename: assets/KR6i0521_002.markers.yaml, hash: 'sha256:d8e3f11cd5556cdf2ebf874b969cb4eff31c1f223babe9bb21b22d4387a4e30d'}
+  - {seq: 3, role: markers, filename: assets/KR6i0521_003.markers.yaml, hash: 'sha256:dec8322decd3124bd588ce17087b7cb4d50d6b547ebf063a2e7d4c86fb485286'}
 table_of_contents:
 - ref:
     seq: 1
@@ -76,4 +76,7 @@ table_of_contents:
   label: 佛昇忉利天為母說法經卷下
   type: juan
   level: 1
-hash: sha256:780d58d25b85eeebeffd76bd5b76a6b3de86f64cbae251fb6020f93c46451a5d
+hash: sha256:7fd5b21c01693ff33f649abba5ed287884c07e3d119aba2564ebb0221f66f1eb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
